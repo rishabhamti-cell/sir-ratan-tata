@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ratan Tata - Feedback</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('ratan-bg.jpg') no-repeat center center/cover;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .container {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 2rem;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+      text-align: center;
+      animation: slideUp 1s ease;
+    }
+
+    h2 {
+      margin-bottom: 1.5rem;
+      color: #f1c40f;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin: 0.7rem 0;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      font-size: 1rem;
+      background: rgba(255,255,255,0.9);
+      color: #2c3e50;
+      transition: 0.3s ease;
+    }
+
+    input:focus, textarea:focus {
+      background: #fff;
+      box-shadow: 0 0 10px #f1c40f;
+    }
+
+    textarea {
+      resize: none;
+      height: 120px;
+    }
+
+    .btn {
+      background: #f39c12;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: bold;
+      margin-top: 1rem;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .btn:hover {
+      background: #e67e22;
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+  <script>
+    function goHome() {
+      window.location.href = "/index.html";
+    }
+
+    function submitFeedback(e){
+      e.preventDefault();
+      alert("Thank you for your feedback! 🙏");
+      document.getElementById("feedbackForm").reset();
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h2>Share Your Feedback</h2>
+    <form id="feedbackForm" onsubmit="submitFeedback(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Feedback..." required></textarea>
+      <button type="submit" class="btn">Submit</button>
+      <button type="button" class="btn" onclick="goHome()">Back to Home</button>
+    </form>
+  </div>
+</body>
+</html>

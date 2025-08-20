@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ratan Tata - Quotes</title>
+  <style>
+    /* General Page Styles */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: url('ratan-bg.jpg') no-repeat center center/cover;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+      animation: slideDown 1s ease;
+    }
+
+    /* Quote Card */
+    blockquote {
+      font-size: 1.3rem;
+      margin: 1.5rem auto;
+      font-style: italic;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 1rem 1.5rem;
+      border-radius: 10px;
+      max-width: 700px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeUp 1s ease forwards;
+    }
+
+    blockquote:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.5);
+    }
+
+    /* Button */
+    .btn {
+      background: #f39c12;
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 2rem;
+      font-size: 1rem;
+      font-weight: bold;
+      transition: background 0.3s ease, transform 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .btn:hover {
+      background: #e67e22;
+      transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+  <script>
+    function goHome(){ 
+      window.location.href="/index.html"; 
+    }
+  </script>
+</head>
+<body>
+  <h1>Inspiring Quotes</h1>
+
+  <blockquote>"I don’t believe in taking the right decisions. I take decisions and then make them right."</blockquote>
+  <blockquote>"None can destroy iron, but its own rust can. Likewise, none can destroy a person, but their own mindset can."</blockquote>
+  <blockquote>"Ups and downs in life are very important to keep us going, because a straight line in an ECG means we are not alive."</blockquote>
+  <blockquote>"Business need to go beyond the interest of their companies to the communities they serve."</blockquote>
+  <blockquote>"Power and wealth are not two of my main stakes."</blockquote>
+  <blockquote>"Take the stones people throw at you and use them to build a monument."</blockquote>
+  <blockquote>"A person who is trying to copy others will be lost in the process of comparison."</blockquote>
+  <blockquote>"Don’t be serious, enjoy life as it comes."</blockquote>
+
+  <button class="btn" onclick="goHome()">Back to Home</button>
+</body>
+</html>

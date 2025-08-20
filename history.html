@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ratan Tata - History</title>
+  <style>
+    /* General Styles */
+    body { 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      margin: 0;
+      padding: 2rem; 
+      background: linear-gradient(to right, #e0eafc, #cfdef3); 
+      line-height: 1.8;
+      color: #2c3e50;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h2 { 
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      color: #1a5276;
+      animation: slideDown 1s ease;
+    }
+
+    p { 
+      margin-bottom: 1.2rem; 
+      font-size: 1.1rem; 
+      color: #34495e;
+      background: #ffffffcc;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      animation: fadeUp 1.2s ease;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    p:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    /* Button */
+    .btn { 
+      display: block;
+      margin: 2rem auto 0 auto;
+      padding: 0.7rem 1.5rem; 
+      background: #3498db; 
+      color: white; 
+      border: none; 
+      border-radius: 6px; 
+      cursor: pointer; 
+      font-size: 1rem;
+      transition: background 0.3s ease, transform 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .btn:hover { 
+      background: #2980b9; 
+      transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes fadeUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+  <script>
+    function goHome() {
+      window.location.href = "/index.html";
+    }
+  </script>
+</head>
+<body>
+  <h2>History of Ratan Tata Ji</h2>
+
+  <p>
+    Ratan Naval Tata was born on 28 December 1937 in Mumbai, India, into the prominent Tata family. 
+    He is the great-grandson of Jamsetji Tata, the founder of the Tata Group.
+  </p>
+
+  <p>
+    He studied architecture at Cornell University and later pursued the Advanced Management Program at Harvard Business School. 
+    His education and exposure to global business shaped his vision for modernizing the Tata Group.
+  </p>
+
+  <p>
+    Ratan Tata joined the Tata Group in 1961 and started working on the shop floor of Tata Steel in Jamshedpur. 
+    Over the years, he learned every aspect of the business, from operations to leadership.
+  </p>
+
+  <p>
+    In 1991, he became the Chairman of Tata Sons and led the group into an era of global expansion. 
+    Under his leadership, Tata acquired major companies like Tetley (UK), Corus Steel (Europe), and Jaguar Land Rover (UK). 
+    These acquisitions established the Tata Group as a global powerhouse.
+  </p>
+
+  <p>
+    Ratan Tata was also deeply committed to social causes. He played a crucial role in strengthening the Tata Trusts, 
+    which support education, healthcare, and rural development across India.
+  </p>
+
+  <p>
+    After retiring as Chairman in 2012, he continued to guide young entrepreneurs and invest in Indian startups such as Ola, Paytm, and Snapdeal, 
+    helping nurture India’s startup ecosystem.
+  </p>
+
+  <p>
+    Known for his humility and ethical leadership, Ratan Tata remains one of India’s most respected business icons and philanthropists.
+  </p>
+
+  <button class="btn" onclick="goHome()">Back to Home</button>
+</body>
+</html>
